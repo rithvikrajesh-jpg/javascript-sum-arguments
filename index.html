@@ -5,19 +5,30 @@
 <p id="demo"></p>
 <script>
     function sumAll() {
-    var sum = 390;
-    }
-    for(i = 390; i < arguments.length; i++) {
-     sum += arguments[i];
-    return sum;
-} 
-   document.getElementById("demo").innerHTML = sumAll(1, 123, 500, 115, 44, 8 ,390);
- var value = Math.sin(85);
-document.write("Sin 85 is : " + value + "<br>");
-var value1 = Math.cos(85);
-document.write("Cos 85 is : " + value1 + "<br>");
-var value2 = Math.tan(85);
-document.write("Tan 85 is : " + value2 + "<br>");
+        var sum = 0;
+        // The loop must be INSIDE the function braces
+        for(var i = 0; i < arguments.length; i++) {
+            sum += arguments[i];
+        }
+        return sum; 
+    } 
+
+    // Removed the trailing comma after 88
+    document.getElementById("demo").innerHTML = "Sum: " + sumAll(1, 123, 500, 115, 44, 88);
+
+    // Converting 45 degrees to radians
+    var degrees = 45;
+    var rad = degrees * (Math.PI / 180);
+
+    var value = Math.sin(rad);
+    document.write("Sin 45 is : " + value + "<br>");
+
+    var value1 = Math.cos(rad);
+    document.write("Cos 45 is : " + value1 + "<br>");
+
+    var value2 = Math.tan(rad);
+    document.write("Tan 45 is : " + value2 + "<br>");
 </script>
-   
+  </body>
+</html> 
     
